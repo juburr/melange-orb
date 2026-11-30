@@ -11,7 +11,7 @@ description: >
 usage:
   version: 2.1
   orbs:
-    melange: juburr/melange-orb@1.3.2
+    melange: juburr/melange-orb@1.3.3
   jobs:
     build-apk:
       parameters:
